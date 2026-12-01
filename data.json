@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-10T07:52:20Z",
+  "generated_at": "2026-12-01T11:19:44Z",
   "property": "KM Bensenville",
   "currency": "USD",
   "meta": {
@@ -204,32 +204,32 @@
         "Unit 2": 1900.0,
         "Unit 3": 1850.0
       },
-      "mortgage": 2999.0,
+      "mortgage": 2299.0,
       "tax": 0.0,
       "insurance": 0.0,
       "utilities": 652.52,
       "maintenance": 0.0,
       "other": 0.0,
-      "expenses": 3651.52,
-      "net_cash_flow": 1798.48
+      "expenses": 2951.52,
+      "net_cash_flow": 2498.48
     },
     {
       "month": "2026-11",
-      "status": "No Data",
+      "status": "Actual",
       "rent": 0.0,
       "unit_rents": {
         "Unit 1": 0.0,
         "Unit 2": 0.0,
         "Unit 3": 0.0
       },
-      "mortgage": 0.0,
+      "mortgage": 2299.0,
       "tax": 0.0,
       "insurance": 0.0,
-      "utilities": 0.0,
+      "utilities": 620.52,
       "maintenance": 0.0,
       "other": 0.0,
-      "expenses": 0.0,
-      "net_cash_flow": 0.0
+      "expenses": 2919.52,
+      "net_cash_flow": -2919.52
     },
     {
       "month": "2026-12",
@@ -700,7 +700,7 @@
       "lease_end": "2027-07-01",
       "rent": 1700.0,
       "deposit": 1000.0,
-      "days_until_expiration": 233,
+      "days_until_expiration": 212,
       "active": true
     },
     {
@@ -710,7 +710,7 @@
       "lease_end": "2027-08-01",
       "rent": 1900.0,
       "deposit": 1750.0,
-      "days_until_expiration": 264,
+      "days_until_expiration": 243,
       "active": true
     },
     {
@@ -720,7 +720,7 @@
       "lease_end": "2027-03-01",
       "rent": 1750.0,
       "deposit": 1750.0,
-      "days_until_expiration": 111,
+      "days_until_expiration": 90,
       "active": true
     }
   ],
@@ -831,20 +831,30 @@
       "internet": 60.0,
       "other": 0.0,
       "total": 652.52
+    },
+    {
+      "month": "2026-11",
+      "electric": 276.0,
+      "gas": 43.52,
+      "water": 241.0,
+      "trash": 0.0,
+      "internet": 60.0,
+      "other": 0.0,
+      "total": 620.52
     }
   ],
   "years": [
     {
       "year": 2026,
       "rent": 52040.0,
-      "mortgage": 23690.17,
+      "mortgage": 25289.17,
       "tax": 0.0,
       "insurance": 1014.0,
-      "utilities": 9790.77,
+      "utilities": 10411.29,
       "maintenance": 4387.0,
       "other": 0.0,
-      "expenses": 38881.94,
-      "net_cash_flow": 13158.06,
+      "expenses": 41101.46,
+      "net_cash_flow": 10938.54,
       "has_data": true
     },
     {

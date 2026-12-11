@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:38:59Z",
+  "generated_at": "2026-12-11T02:08:48Z",
   "property": "KM Bensenville",
   "currency": "USD",
   "meta": {
@@ -216,11 +216,11 @@
     {
       "month": "2026-11",
       "status": "Actual",
-      "rent": 0.0,
+      "rent": 5450.0,
       "unit_rents": {
-        "Unit 1": 0.0,
-        "Unit 2": 0.0,
-        "Unit 3": 0.0
+        "Unit 1": 1700.0,
+        "Unit 2": 1900.0,
+        "Unit 3": 1850.0
       },
       "mortgage": 2299.0,
       "tax": 0.0,
@@ -229,16 +229,16 @@
       "maintenance": 0.0,
       "other": 0.0,
       "expenses": 2919.52,
-      "net_cash_flow": -2919.52
+      "net_cash_flow": 2530.48
     },
     {
       "month": "2026-12",
-      "status": "No Data",
-      "rent": 0.0,
+      "status": "Actual",
+      "rent": 5450.0,
       "unit_rents": {
-        "Unit 1": 0.0,
-        "Unit 2": 0.0,
-        "Unit 3": 0.0
+        "Unit 1": 1700.0,
+        "Unit 2": 1900.0,
+        "Unit 3": 1850.0
       },
       "mortgage": 0.0,
       "tax": 0.0,
@@ -247,7 +247,7 @@
       "maintenance": 0.0,
       "other": 0.0,
       "expenses": 0.0,
-      "net_cash_flow": 0.0
+      "net_cash_flow": 5450.0
     },
     {
       "month": "2027-01",
@@ -700,7 +700,7 @@
       "lease_end": "2027-07-01",
       "rent": 1700.0,
       "deposit": 1000.0,
-      "days_until_expiration": 203,
+      "days_until_expiration": 202,
       "active": true
     },
     {
@@ -710,7 +710,7 @@
       "lease_end": "2027-08-01",
       "rent": 1900.0,
       "deposit": 1750.0,
-      "days_until_expiration": 234,
+      "days_until_expiration": 233,
       "active": true
     },
     {
@@ -720,7 +720,7 @@
       "lease_end": "2027-03-01",
       "rent": 1750.0,
       "deposit": 1750.0,
-      "days_until_expiration": 81,
+      "days_until_expiration": 80,
       "active": true
     }
   ],
@@ -846,7 +846,7 @@
   "years": [
     {
       "year": 2026,
-      "rent": 52040.0,
+      "rent": 62940.0,
       "mortgage": 25289.17,
       "tax": 0.0,
       "insurance": 1014.0,
@@ -854,7 +854,7 @@
       "maintenance": 4387.0,
       "other": 0.0,
       "expenses": 41101.46,
-      "net_cash_flow": 10938.54,
+      "net_cash_flow": 21838.54,
       "has_data": true
     },
     {

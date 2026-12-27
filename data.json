@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:54:11Z",
+  "generated_at": "2026-12-27T02:06:06Z",
   "property": "KM Bensenville",
   "currency": "USD",
   "meta": {
@@ -700,7 +700,7 @@
       "lease_end": "2027-07-01",
       "rent": 1700.0,
       "deposit": 1000.0,
-      "days_until_expiration": 187,
+      "days_until_expiration": 186,
       "active": true
     },
     {
@@ -710,7 +710,7 @@
       "lease_end": "2027-08-01",
       "rent": 1900.0,
       "deposit": 1750.0,
-      "days_until_expiration": 218,
+      "days_until_expiration": 217,
       "active": true
     },
     {
@@ -720,7 +720,7 @@
       "lease_end": "2027-03-01",
       "rent": 1750.0,
       "deposit": 1750.0,
-      "days_until_expiration": 65,
+      "days_until_expiration": 64,
       "active": true
     }
   ],
